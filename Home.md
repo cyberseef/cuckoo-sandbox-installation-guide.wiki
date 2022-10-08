@@ -1,0 +1,2 @@
+Welcome to the cuckoo-sandbox-installation-guide wiki!
+It is the latest working setup guide for the outdated Cuckoo Sandbox used for Malware Analysis. It was released in 2010 but after its due time lost support to be updated. Seeing that quite some people still prefer using or trying this Sandbox I have uploaded a Guide which is up-to-date.
